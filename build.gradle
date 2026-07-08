@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.miniexpansion'
+version = '1.0.3'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url = 'https://repo.helpch.at/releases' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.1-R0.1-SNAPSHOT'
+    compileOnly 'me.clip:placeholderapi:2.11.6'
+}
+
+jar {
+    archiveFileName.set('MiniExpansion.jar')
+}
